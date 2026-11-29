@@ -1,0 +1,16 @@
+{
+  "contractVersion": 1,
+  "key": "zestora",
+  "name": "Zestora",
+  "siteTypes": ["store"],
+  "locales": ["en", "fa"],
+  "proxiesApi": false,
+  "build": {
+    "buildPack": "dockerfile",
+    "dockerfileLocation": "Dockerfile",
+    "port": 3000,
+    "healthCheckPath": "/api/health",
+    "isStatic": false
+  },
+  "contentSlots": [{ "key": "home", "type": "page", "required": false, "labelFa": "صفحه اصلی" }]
+}
